@@ -1,0 +1,42 @@
+sku,category_name,weight
+APP-TS-001,Gift Ideas,1.0
+APP-TS-002,Gift Ideas,1.0
+APP-HD-001,Everyday Basics,0.5
+APP-HD-001,Gift Ideas,0.5
+APP-JN-001,Gift Ideas,1.0
+APP-JN-002,Everyday Basics,0.5
+APP-JN-002,Gift Ideas,0.5
+APP-SH-001,Everyday Basics,0.3333
+APP-SH-001,Gift Ideas,0.3333
+APP-SH-001,Outdoor,0.3334
+APP-JK-001,Everyday Basics,0.3333
+APP-JK-001,Gift Ideas,0.3333
+APP-JK-001,Outdoor,0.3334
+APP-JK-002,Everyday Basics,1.0
+FTW-RN-001,Outdoor,1.0
+FTW-RN-002,Active Life,1.0
+FTW-CS-001,Active Life,0.5
+FTW-CS-001,Outdoor,0.5
+FTW-CS-002,Outdoor,1.0
+FTW-BT-001,Active Life,0.5
+FTW-BT-001,Outdoor,0.5
+HOM-KT-001,Gift Ideas,0.5
+HOM-KT-001,Home Comfort,0.5
+HOM-KT-002,Gift Ideas,0.5
+HOM-KT-002,Home Comfort,0.5
+HOM-BD-001,Gift Ideas,1.0
+HOM-BD-002,Gift Ideas,0.5
+HOM-BD-002,Home Comfort,0.5
+HOM-DC-001,Gift Ideas,0.5
+HOM-DC-001,Home Comfort,0.5
+ELE-AU-001,Gift Ideas,0.5
+ELE-AU-001,Tech & Gadgets,0.5
+ELE-AU-002,Gift Ideas,1.0
+ELE-WR-001,Active Life,0.5
+ELE-WR-001,Gift Ideas,0.5
+ELE-WR-002,Tech & Gadgets,1.0
+ELE-AC-001,Active Life,0.5
+ELE-AC-001,Gift Ideas,0.5
+ELE-AC-002,Active Life,0.3333
+ELE-AC-002,Gift Ideas,0.3333
+ELE-AC-002,Tech & Gadgets,0.3334
